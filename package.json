@@ -1,0 +1,31 @@
+{
+  "name": "salman-profile",
+  "version": "1.0.0",
+  "description": "Motivated and skilled Software Engineer with strong expertise in web development and<br>backend systems. Proficient in JavaScript and Node.js, with hands-on experience in<br>building scalable applications and optimizing performance. Experienced in API<br>integration, UI/UX improvements, and implementing efficient coding practices.<br>Collaborative team player with strong problem-solving abilities and a commitment to<br>continuous learning and innovation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/serve.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salman-ahmed356/salman-ahmed356.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/salman-ahmed356/salman-ahmed356/issues"
+  },
+  "homepage": "https://github.com/salman-ahmed356/salman-ahmed356#readme",
+  "private": "true",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

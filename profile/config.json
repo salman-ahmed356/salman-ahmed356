@@ -1,0 +1,126 @@
+{
+  "username": "salman-ahmed356",
+  "headerName": "SALMAN",
+  "fullName": "Salman Ahmed",
+  "role": "Co-founder & CTO at Sysvon. I build web apps, backends and WhatsApp automation",
+  "location": "",
+  "about": [
+    {
+      "message": "building a clinic WhatsApp platform: AI booking in Urdu",
+      "date": "now"
+    },
+    {
+      "message": "shipped an ERP for a pharmaceutical distributor",
+      "date": "dec 2026"
+    },
+    {
+      "message": "co-founded Sysvon, leading engineering as CTO",
+      "date": "sep 2025"
+    },
+    {
+      "message": "full-stack dev at Let's Ask UAE: Node APIs 50% faster",
+      "date": "2025"
+    },
+    {
+      "message": "first commits: snake and space shooter in vanilla JS",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "nodedotjs",
+    "express",
+    "javascript",
+    "typescript",
+    "python",
+    "flask",
+    "fastapi",
+    "react",
+    "mongodb",
+    "postgresql",
+    "docker",
+    "nginx",
+    "tailwindcss",
+    "socketdotio",
+    "jsonwebtokens",
+    "git"
+  ],
+  "stats": [
+    "commits",
+    "contributions",
+    "activeDays"
+  ],
+  "excludeLanguages": [
+    "HTML",
+    "Mako",
+    "Shell",
+    "Dockerfile"
+  ],
+  "projects": [
+    {
+      "name": "Pharma Distribution ERP",
+      "url": "https://salman-portfolio.xyz/#work",
+      "description": "Replaced an Excel sales register: invoicing, batch stock, landed cost and targets.",
+      "language": "TypeScript",
+      "tags": [
+        "NestJS",
+        "Prisma",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Clinic WhatsApp Platform",
+      "url": "https://salman-portfolio.xyz/#work",
+      "description": "In development: an AI agent that books physio sessions over WhatsApp.",
+      "language": "TypeScript",
+      "tags": [
+        "WhatsApp",
+        "AI agent",
+        "Postgres"
+      ]
+    },
+    {
+      "name": "Vehicle Inspection System",
+      "url": "https://salman-portfolio.xyz/#work",
+      "description": "Multi-tenant inspection platform with scheduling, RBAC and bilingual PDF reports.",
+      "language": "Python",
+      "tags": [
+        "Flask",
+        "MySQL",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Session Management Platform",
+      "url": "https://salman-portfolio.xyz/#work",
+      "description": "Training sessions with real-time WhatsApp notifications and cron scheduling.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "MongoDB",
+        "WhatsApp API"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "icon": "globe",
+      "url": "https://salman-portfolio.xyz/"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/salman-ahmed356"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/salman-ahmed-se/"
+    },
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/usuallysalman/"
+    }
+  ]
+}
