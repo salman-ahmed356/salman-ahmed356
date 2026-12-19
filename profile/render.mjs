@@ -266,7 +266,10 @@ async function headerCard(th, mode) {
   body += `<g clip-path="url(#nm)"><rect class="sw" x="${gx - 220}" y="${gy}" width="200" height="${rows * step}" fill="url(#sw)"/></g>`;
   // Role, location and handle.
   const ty = gy + rows * step + 44;
-  const roleLines = wrap(config.role, Math.floor(gw / (22 * CHAR_W)));
+  // Break after each sentence when the role is two short ones; otherwise wrap to width.
+  const maxRole = Math.floor(gw / (22 * CHAR_W));
+  const sentences = config.role.match(/[^.]+\.?/g).map((s) => s.trim());
+  const roleLines = sentences.length === 2 && sentences.every((s) => s.length <= maxRole) ? sentences : wrap(config.role, maxRole);
   roleLines.forEach((l, i) => (body += `<text class="t f" x="${gx}" y="${ty + i * 32}" font-size="22" fill="${th.text}" ${delay(2.4 + i * 0.15)}>${esc(l)}</text>`));
   const meta = [config.location, `github.com/${config.username}`].filter(Boolean).join('  ·  ');
   body += `<text class="t f" x="${gx}" y="${ty + roleLines.length * 32 + 8}" font-size="17" fill="${th.muted}" ${delay(2.8)}>${esc(meta)}</text>`;
