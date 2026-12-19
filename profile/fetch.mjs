@@ -43,10 +43,11 @@ async function gql(query, variables) {
 }
 
 async function viaGraphQL() {
+  const { user: who } = await gql(`query($login: String!) { user(login: $login) { id } }`, { login });
   const { user } = await gql(
-    `query($login: String!) {
+    `query($login: String!, $uid: ID!) {
       user(login: $login) {
-        login name createdAt
+        id login name createdAt
         followers { totalCount }
         pullRequests { totalCount }
         issues { totalCount }
@@ -54,6 +55,7 @@ async function viaGraphQL() {
           totalCount
           nodes {
             name stargazerCount
+            defaultBranchRef { target { ... on Commit { history(author: { id: $uid }) { totalCount } } } }
             languages(first: 20, orderBy: { field: SIZE, direction: DESC }) {
               edges { size node { name color } }
             }
@@ -67,7 +69,7 @@ async function viaGraphQL() {
         }
       }
     }`,
-    { login },
+    { login, uid: who.id },
   );
 
   // All-time commits: contributionsCollection covers at most one year, so add up each year.
@@ -85,6 +87,12 @@ async function viaGraphQL() {
     );
     commits += r.user.contributionsCollection.totalCommitContributions;
   }
+  // The yearly totals skip commits GitHub doesn't count as contributions (other branches, older
+  // repos), so also count your commits on each of your repos' default branch and keep the larger.
+  const repoCommits = user.repositories.nodes.reduce(
+    (n, r) => n + (r.defaultBranchRef?.target?.history?.totalCount || 0), 0);
+  console.log(`Commits: ${commits} from yearly contributions, ${repoCommits} on your repos' main branches.`);
+  commits = Math.max(commits, repoCommits);
 
   const languages = {};
   let stars = 0;
